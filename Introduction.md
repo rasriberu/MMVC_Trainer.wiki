@@ -16,8 +16,3 @@ https://arxiv.org/abs/2106.06103 https://github.com/jaywalnut310/vits
 
 ## 1.3. Author
 Isle Tennos Twitter : https://twitter.com/IsleTennos
-
-***
-© Copyright 2022, Isle.Tennos. Revision c7d17a40.
-
-Built with [Sphinx](https://www.sphinx-doc.org/) using a [theme](https://github.com/readthedocs/sphinx_rtd_theme) provided by [Read the Docs](https://readthedocs.org/).
